@@ -30,3 +30,6 @@ La importación de un inventario futuro de aproximadamente 6,000 registros reque
 - `tests/smoke.py`: pruebas estáticas mínimas.
 
 Las imágenes remotas y el mapa requieren conexión a Internet; la fotografía de portada es **ilustrativa**, pendiente de reemplazar por material propio o con licencia comprobada.
+
+## v0.2
+Fotografías propias proporcionadas por el autor del proyecto (2019), portada y galería local. Corrección de carga CSS y contención Leaflet. Ver docs/H1-02.md.
