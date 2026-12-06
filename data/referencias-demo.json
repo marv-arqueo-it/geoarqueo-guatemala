@@ -1,0 +1,5 @@
+[
+  {"id":"GA-DEMO-001","nombre":"Guatemala — referencia territorial","departamento":"Guatemala","municipio":"Sin asignar","periodo":"No determinado","lat":14.6349,"lon":-90.5069,"descripcion":"Marcador ubicado en una referencia urbana general, NO en un sitio arqueológico. Se utiliza para probar el buscador y la visualización.","tipo":"demostracion","publicable":true},
+  {"id":"GA-DEMO-002","nombre":"Petén — referencia territorial","departamento":"Petén","municipio":"Sin asignar","periodo":"No determinado","lat":16.9296,"lon":-89.8918,"descripcion":"Referencia territorial aproximada en el área urbana de Flores. No representa ningún sitio arqueológico real.","tipo":"demostracion","publicable":true},
+  {"id":"GA-DEMO-003","nombre":"Izabal — referencia territorial","departamento":"Izabal","municipio":"Sin asignar","periodo":"No determinado","lat":15.7289,"lon":-88.5940,"descripcion":"Referencia territorial en Puerto Barrios para fines de demostración, no una ubicación arqueológica.","tipo":"demostracion","publicable":true}
+]
