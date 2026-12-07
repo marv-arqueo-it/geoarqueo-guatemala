@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "GT-GUA-F0001",
+    "nombre": "Acatán",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 5,
+      "pagina_fin": 6
+    }
+  },
+  {
+    "id": "GT-GUA-F0002",
+    "nombre": "Aeropuerto",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 7,
+      "pagina_fin": 8
+    }
+  },
+  {
+    "id": "GT-GUA-F0003",
+    "nombre": "Alux",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Desconocida",
+    "primer_reporte": "1952",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 9,
+      "pagina_fin": 9
+    }
+  },
+  {
+    "id": "GT-GUA-F0004",
+    "nombre": "Alto Nacahuil / Upper Nacahuil",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 10,
+      "pagina_fin": 10
+    }
+  },
+  {
+    "id": "GT-GUA-F0005",
+    "nombre": "Amatitlán",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 11,
+      "pagina_fin": 12
+    }
+  },
+  {
+    "id": "GT-GUA-F0006",
+    "nombre": "Aurora",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 13,
+      "pagina_fin": 14
+    }
+  },
+  {
+    "id": "GT-GUA-F0007",
+    "nombre": "Ayapan Alto y Ayapan Bajo",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": null,
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 15,
+      "pagina_fin": 15
+    }
+  },
+  {
+    "id": "GT-GUA-F0008",
+    "nombre": "Aycinena",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 16,
+      "pagina_fin": 17
+    }
+  },
+  {
+    "id": "GT-GUA-F0009",
+    "nombre": "Azacualpilla",
+    "departamento": "Guatemala",
+    "municipio": "Palencia",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 18,
+      "pagina_fin": 18
+    }
+  },
+  {
+    "id": "GT-GUA-F0010",
+    "nombre": "Bajo Nacahuil/ Lower Nacahuil",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 19,
+      "pagina_fin": 19
+    }
+  },
+  {
+    "id": "GT-GUA-F0011",
+    "nombre": "(El) Bálsamo",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 20,
+      "pagina_fin": 21
+    }
+  },
+  {
+    "id": "GT-GUA-F0012",
+    "nombre": "Bárcenas",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Postclásico",
+    "primer_reporte": "1941",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 22,
+      "pagina_fin": 22
+    }
+  },
+  {
+    "id": "GT-GUA-F0013",
+    "nombre": "Bethania",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 23,
+      "pagina_fin": 24
+    }
+  },
+  {
+    "id": "GT-GUA-F0014",
+    "nombre": "Bran",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico Temprano",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 25,
+      "pagina_fin": 26
+    }
+  },
+  {
+    "id": "GT-GUA-F0015",
+    "nombre": "Campo Marte",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 27,
+      "pagina_fin": 27
+    }
+  },
+  {
+    "id": "GT-GUA-F0016",
+    "nombre": "Canchón",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 28,
+      "pagina_fin": 29
+    }
+  },
+  {
+    "id": "GT-GUA-F0017",
+    "nombre": "Cantón 21",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1951",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 30,
+      "pagina_fin": 30
+    }
+  },
+  {
+    "id": "GT-GUA-F0018",
+    "nombre": "Castillo",
+    "departamento": "Guatemala",
+    "municipio": "San Juan Sacatepéquez",
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1941",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 31,
+      "pagina_fin": 32
+    }
+  },
+  {
+    "id": "GT-GUA-F0019",
+    "nombre": "Cementerio",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 33,
+      "pagina_fin": 34
+    }
+  },
+  {
+    "id": "GT-GUA-F0020",
+    "nombre": "Cerrito",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico y Clásico Temprano",
+    "primer_reporte": "1941",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 35,
+      "pagina_fin": 36
+    }
+  },
+  {
+    "id": "GT-GUA-F0021",
+    "nombre": "Cerritos",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1941",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 37,
+      "pagina_fin": 37
+    }
+  },
+  {
+    "id": "GT-GUA-F0022",
+    "nombre": "Chillaní (San Antonio Las Flores)",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Altiplano Central",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1975",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 38,
+      "pagina_fin": 38
+    }
+  },
+  {
+    "id": "GT-GUA-F0023",
+    "nombre": "Chinautla",
+    "departamento": "Guatemala",
+    "municipio": "Chinautla",
+    "region": "Altiplano Central",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 39,
+      "pagina_fin": 40
+    }
+  },
+  {
+    "id": "GT-GUA-F0024",
+    "nombre": "Chuarrancho",
+    "departamento": "Guatemala",
+    "municipio": "Chuarrancho",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 41,
+      "pagina_fin": 41
+    }
+  },
+  {
+    "id": "GT-GUA-F0025",
+    "nombre": "Cieneguilla/ Cienagüilla",
+    "departamento": "Guatemala",
+    "municipio": "San José Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "E.M. Shook",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 42,
+      "pagina_fin": 43
+    }
+  },
+  {
+    "id": "GT-GUA-F0026",
+    "nombre": "Clara",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1949",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 44,
+      "pagina_fin": 45
+    }
+  },
+  {
+    "id": "GT-GUA-F0027",
+    "nombre": "Colonia Abril",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1941",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 46,
+      "pagina_fin": 47
+    }
+  },
+  {
+    "id": "GT-GUA-F0028",
+    "nombre": "Colonia Progreso",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 48,
+      "pagina_fin": 48
+    }
+  },
+  {
+    "id": "GT-GUA-F0029",
+    "nombre": "Concepción Lomas",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 49,
+      "pagina_fin": 49
+    }
+  },
+  {
+    "id": "GT-GUA-F0030",
+    "nombre": "Contreras",
+    "departamento": "Guatemala",
+    "municipio": "Amatitlán",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 50,
+      "pagina_fin": 51
+    }
+  },
+  {
+    "id": "GT-GUA-F0031",
+    "nombre": "Cotió",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 52,
+      "pagina_fin": 53
+    }
+  },
+  {
+    "id": "GT-GUA-F0032",
+    "nombre": "Cristina",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1951",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 54,
+      "pagina_fin": 55
+    }
+  },
+  {
+    "id": "GT-GUA-F0033",
+    "nombre": "Cruz de Cotió",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 56,
+      "pagina_fin": 57
+    }
+  },
+  {
+    "id": "GT-GUA-F0034",
+    "nombre": "Cueva del Peñón (Penol Cave)/ Cueva de Piñol",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 58,
+      "pagina_fin": 58
+    }
+  },
+  {
+    "id": "GT-GUA-F0035",
+    "nombre": "Dale/ Dales",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1950",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 59,
+      "pagina_fin": 59
+    }
+  },
+  {
+    "id": "GT-GUA-F0036",
+    "nombre": "Darío",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 60,
+      "pagina_fin": 60
+    }
+  },
+  {
+    "id": "GT-GUA-F0037",
+    "nombre": "El Bálsamo",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 61,
+      "pagina_fin": 61
+    }
+  },
+  {
+    "id": "GT-GUA-F0038",
+    "nombre": "El Cerezo",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 62,
+      "pagina_fin": 62
+    }
+  },
+  {
+    "id": "GT-GUA-F0039",
+    "nombre": "El Cerrito",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 63,
+      "pagina_fin": 63
+    }
+  },
+  {
+    "id": "GT-GUA-F0040",
+    "nombre": "El Mulato",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": "1952",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 64,
+      "pagina_fin": 65
+    }
+  },
+  {
+    "id": "GT-GUA-F0041",
+    "nombre": "El Rodeo/ Rodeo/ Ross, Rodeo-Naranjo",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico Tardío",
+    "primer_reporte": "1952",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 66,
+      "pagina_fin": 66
+    }
+  },
+  {
+    "id": "GT-GUA-F0042",
+    "nombre": "Rosario",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 67,
+      "pagina_fin": 67
+    }
+  },
+  {
+    "id": "GT-GUA-F0043",
+    "nombre": "El Tesoro/ Tesoro",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 68,
+      "pagina_fin": 68
+    }
+  },
+  {
+    "id": "GT-GUA-F0044",
+    "nombre": "Zarzal",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1948",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 69,
+      "pagina_fin": 69
+    }
+  },
+  {
+    "id": "GT-GUA-F0045",
+    "nombre": "Estancia Vieja",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 70,
+      "pagina_fin": 70
+    }
+  },
+  {
+    "id": "GT-GUA-F0046",
+    "nombre": "El Portillo/ Finca El Portillo",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1943",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 71,
+      "pagina_fin": 72
+    }
+  },
+  {
+    "id": "GT-GUA-F0047",
+    "nombre": "Guayabo (El Guayabo)",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 73,
+      "pagina_fin": 73
+    }
+  },
+  {
+    "id": "GT-GUA-F0048",
+    "nombre": "Pilar",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 74,
+      "pagina_fin": 74
+    }
+  },
+  {
+    "id": "GT-GUA-F0049",
+    "nombre": "Eureka",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 75,
+      "pagina_fin": 76
+    }
+  },
+  {
+    "id": "GT-GUA-F0050",
+    "nombre": "Charcas (Las)",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 77,
+      "pagina_fin": 78
+    }
+  },
+  {
+    "id": "GT-GUA-F0051",
+    "nombre": "Finca San Antonio Frutal/ El Frutal/ San Antonio El Frutal",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 79,
+      "pagina_fin": 79
+    }
+  },
+  {
+    "id": "GT-GUA-F0052",
+    "nombre": "Finca San Rafael/ San Rafael",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 80,
+      "pagina_fin": 80
+    }
+  },
+  {
+    "id": "GT-GUA-F0053",
+    "nombre": "Santa Isabel",
+    "departamento": "Guatemala",
+    "municipio": "San José Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 81,
+      "pagina_fin": 81
+    }
+  },
+  {
+    "id": "GT-GUA-F0054",
+    "nombre": "Santa Marta",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 82,
+      "pagina_fin": 82
+    }
+  },
+  {
+    "id": "GT-GUA-F0055",
+    "nombre": "Garland",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico Tardío",
+    "primer_reporte": "1952",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 83,
+      "pagina_fin": 84
+    }
+  },
+  {
+    "id": "GT-GUA-F0056",
+    "nombre": "Graciela",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 85,
+      "pagina_fin": 86
+    }
+  },
+  {
+    "id": "GT-GUA-F0057",
+    "nombre": "Guacamaya",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1949",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 87,
+      "pagina_fin": 88
+    }
+  },
+  {
+    "id": "GT-GUA-F0058",
+    "nombre": "Guías",
+    "departamento": "Guatemala",
+    "municipio": "Chinautla",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 89,
+      "pagina_fin": 89
+    }
+  },
+  {
+    "id": "GT-GUA-F0059",
+    "nombre": "Guayabo",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 90,
+      "pagina_fin": 90
+    }
+  },
+  {
+    "id": "GT-GUA-F0060",
+    "nombre": "Cerrillos (Los) o Jocotillo",
+    "departamento": "Guatemala",
+    "municipio": null,
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "departamental",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 91,
+      "pagina_fin": 91
+    }
+  },
+  {
+    "id": "GT-GUA-F0061",
+    "nombre": "Jorgia",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 92,
+      "pagina_fin": 93
+    }
+  },
+  {
+    "id": "GT-GUA-F0062",
+    "nombre": "Brigada (La)",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 94,
+      "pagina_fin": 95
+    }
+  },
+  {
+    "id": "GT-GUA-F0063",
+    "nombre": "La Canoa",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 96,
+      "pagina_fin": 96
+    }
+  },
+  {
+    "id": "GT-GUA-F0064",
+    "nombre": "La Cruz",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano y Tardío",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 97,
+      "pagina_fin": 97
+    }
+  },
+  {
+    "id": "GT-GUA-F0065",
+    "nombre": "La Falda",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico y Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 98,
+      "pagina_fin": 99
+    }
+  },
+  {
+    "id": "GT-GUA-F0066",
+    "nombre": "La Montaña",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": "1947",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 100,
+      "pagina_fin": 100
+    }
+  },
+  {
+    "id": "GT-GUA-F0067",
+    "nombre": "La Palmita",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 101,
+      "pagina_fin": 101
+    }
+  },
+  {
+    "id": "GT-GUA-F0068",
+    "nombre": "La Reforma",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 102,
+      "pagina_fin": 102
+    }
+  },
+  {
+    "id": "GT-GUA-F0069",
+    "nombre": "La Ruina",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 103,
+      "pagina_fin": 103
+    }
+  },
+  {
+    "id": "GT-GUA-F0070",
+    "nombre": "La Sanja /La Zanja",
+    "departamento": "Guatemala",
+    "municipio": "Fraijanes",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 104,
+      "pagina_fin": 105
+    }
+  },
+  {
+    "id": "GT-GUA-F0071",
+    "nombre": "Lavarreda",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 106,
+      "pagina_fin": 107
+    }
+  },
+  {
+    "id": "GT-GUA-F0072",
+    "nombre": "Lehnsen",
+    "departamento": "Guatemala",
+    "municipio": "Chinautla",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 108,
+      "pagina_fin": 108
+    }
+  },
+  {
+    "id": "GT-GUA-F0073",
+    "nombre": "Lo de Bran/ Bran",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico Temprano",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 109,
+      "pagina_fin": 110
+    }
+  },
+  {
+    "id": "GT-GUA-F0074",
+    "nombre": "Lo de Fuentes/Fuentes",
+    "departamento": "Guatemala",
+    "municipio": "Mixco",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 111,
+      "pagina_fin": 112
+    }
+  },
+  {
+    "id": "GT-GUA-F0075",
+    "nombre": "Arcos (Los)",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Altiplano Central",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 113,
+      "pagina_fin": 114
+    }
+  },
+  {
+    "id": "GT-GUA-F0076",
+    "nombre": "Los Cimientos",
+    "departamento": "Guatemala",
+    "municipio": "Chinautla",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 115,
+      "pagina_fin": 116
+    }
+  },
+  {
+    "id": "GT-GUA-F0077",
+    "nombre": "Los Cipreses",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 117,
+      "pagina_fin": 117
+    }
+  },
+  {
+    "id": "GT-GUA-F0078",
+    "nombre": "Los Eucaliptos",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano y Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 118,
+      "pagina_fin": 119
+    }
+  },
+  {
+    "id": "GT-GUA-F0079",
+    "nombre": "Los Jicaques/Jicaques/C ontreras Alto",
+    "departamento": "Guatemala",
+    "municipio": "Amatitlán",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Postclásico",
+    "primer_reporte": "1959",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 120,
+      "pagina_fin": 120
+    }
+  },
+  {
+    "id": "GT-GUA-F0080",
+    "nombre": "Mejicanos",
+    "departamento": "Guatemala",
+    "municipio": "Amatitlán",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico y Clásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 121,
+      "pagina_fin": 122
+    }
+  },
+  {
+    "id": "GT-GUA-F0081",
+    "nombre": "Minerva",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 123,
+      "pagina_fin": 123
+    }
+  },
+  {
+    "id": "GT-GUA-F0082",
+    "nombre": "Molina",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 124,
+      "pagina_fin": 124
+    }
+  },
+  {
+    "id": "GT-GUA-F0083",
+    "nombre": "Pamplona",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico Temprano",
+    "primer_reporte": "1950",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 125,
+      "pagina_fin": 125
+    }
+  },
+  {
+    "id": "GT-GUA-F0084",
+    "nombre": "Pelikan/ Pelicano",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 126,
+      "pagina_fin": 127
+    }
+  },
+  {
+    "id": "GT-GUA-F0085",
+    "nombre": "Petapa",
+    "departamento": "Guatemala",
+    "municipio": "San Miguel Petapa",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1.17.8.1",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 128,
+      "pagina_fin": 128
+    }
+  },
+  {
+    "id": "GT-GUA-F0086",
+    "nombre": "Piedra Parada",
+    "departamento": "Guatemala",
+    "municipio": "Santa Catarina Pinula",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 129,
+      "pagina_fin": 130
+    }
+  },
+  {
+    "id": "GT-GUA-F0087",
+    "nombre": "Piñol",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1952",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 131,
+      "pagina_fin": 131
+    }
+  },
+  {
+    "id": "GT-GUA-F0088",
+    "nombre": "Plan Grande",
+    "departamento": "Guatemala",
+    "municipio": "Palencia",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 132,
+      "pagina_fin": 132
+    }
+  },
+  {
+    "id": "GT-GUA-F0089",
+    "nombre": "Kaminaljuyu",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": "1926",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 133,
+      "pagina_fin": 136
+    }
+  },
+  {
+    "id": "GT-GUA-F0090",
+    "nombre": "Sacul",
+    "departamento": "Guatemala",
+    "municipio": "San Raymundo",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 137,
+      "pagina_fin": 137
+    }
+  },
+  {
+    "id": "GT-GUA-F0091",
+    "nombre": "San Rafael/San Rafael Los Vados",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 138,
+      "pagina_fin": 139
+    }
+  },
+  {
+    "id": "GT-GUA-F0092",
+    "nombre": "San Antonio Frutal",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico a Clásico",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 140,
+      "pagina_fin": 140
+    }
+  },
+  {
+    "id": "GT-GUA-F0093",
+    "nombre": "San Antonio Las Flores",
+    "departamento": "Guatemala",
+    "municipio": "Chinautla",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 141,
+      "pagina_fin": 141
+    }
+  },
+  {
+    "id": "GT-GUA-F0094",
+    "nombre": "San Antonio Sánchez",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico y Clásico Tardío",
+    "primer_reporte": "1945",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 142,
+      "pagina_fin": 143
+    }
+  },
+  {
+    "id": "GT-GUA-F0095",
+    "nombre": "San Pedro Ayampuc",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 144,
+      "pagina_fin": 144
+    }
+  },
+  {
+    "id": "GT-GUA-F0096",
+    "nombre": "San Rafael",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1943",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 145,
+      "pagina_fin": 146
+    }
+  },
+  {
+    "id": "GT-GUA-F0097",
+    "nombre": "San Vicente",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": "1947",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 147,
+      "pagina_fin": 148
+    }
+  },
+  {
+    "id": "GT-GUA-F0098",
+    "nombre": "Santa Clara",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Preclásico",
+    "primer_reporte": "1948",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 149,
+      "pagina_fin": 149
+    }
+  },
+  {
+    "id": "GT-GUA-F0099",
+    "nombre": "Santa Octavia",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": "Postclásico",
+    "primer_reporte": "1947",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 150,
+      "pagina_fin": 150
+    }
+  },
+  {
+    "id": "GT-GUA-F0100",
+    "nombre": "Santa Rosa",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": null,
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 151,
+      "pagina_fin": 151
+    }
+  },
+  {
+    "id": "GT-GUA-F0101",
+    "nombre": "Solano",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Temprano a Postclásico",
+    "primer_reporte": "1944",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 152,
+      "pagina_fin": 153
+    }
+  },
+  {
+    "id": "GT-GUA-F0102",
+    "nombre": "Tabloncitos",
+    "departamento": "Guatemala",
+    "municipio": "Palencia",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1945",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 154,
+      "pagina_fin": 154
+    }
+  },
+  {
+    "id": "GT-GUA-F0103",
+    "nombre": "Taltic",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1952",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 155,
+      "pagina_fin": 156
+    }
+  },
+  {
+    "id": "GT-GUA-F0104",
+    "nombre": "Trapiche Grande",
+    "departamento": "Guatemala",
+    "municipio": "Chuarrancho",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1944",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 157,
+      "pagina_fin": 157
+    }
+  },
+  {
+    "id": "GT-GUA-F0105",
+    "nombre": "Villa Nueva",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Clásico Tardío",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 158,
+      "pagina_fin": 159
+    }
+  },
+  {
+    "id": "GT-GUA-F0106",
+    "nombre": "Villa Lobos/ Villalobos",
+    "departamento": "Guatemala",
+    "municipio": "Villa Nueva",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 160,
+      "pagina_fin": 160
+    }
+  },
+  {
+    "id": "GT-GUA-F0107",
+    "nombre": "Virginia",
+    "departamento": "Guatemala",
+    "municipio": "Villa Canales",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": "1945",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 161,
+      "pagina_fin": 162
+    }
+  },
+  {
+    "id": "GT-GUA-F0108",
+    "nombre": "Vuelta Grande",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": null,
+    "primer_reporte": "1948",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 163,
+      "pagina_fin": 163
+    }
+  },
+  {
+    "id": "GT-GUA-F0109",
+    "nombre": "Yampuc",
+    "departamento": "Guatemala",
+    "municipio": "San Pedro Ayampuc",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1975",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 164,
+      "pagina_fin": 164
+    }
+  },
+  {
+    "id": "GT-GUA-F0110",
+    "nombre": "Zapote",
+    "departamento": "Guatemala",
+    "municipio": "Guatemala",
+    "region": "Tierras Altas",
+    "temporalidad": "Indeterminado",
+    "primer_reporte": "1942",
+    "precision_geografica": "municipal",
+    "geometry": null,
+    "fuente": {
+      "documento": "Guatemala.pdf",
+      "pagina_inicio": 165,
+      "pagina_fin": 165
+    }
+  }
+]
