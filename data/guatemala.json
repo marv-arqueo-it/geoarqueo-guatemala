@@ -15,7 +15,8 @@
       "pagina_fin": 6
     },
     "antecedentes": "Edwin Shook visitó Acatán en 1942; María Corado realizó un reconocimiento en 2006. La identificación arqueológica original no fue concluyente.",
-    "hallazgos": "Corado reportó escasos materiales arqueológicos superficiales."
+    "hallazgos": "Se registró escaso material superficial; la identificación inicial fue incierta.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0002",
@@ -33,7 +34,9 @@
       "pagina_fin": 8
     },
     "antecedentes": "Shook realizó una visita en 1942 y Corado efectuó un reconocimiento en 2007.",
-    "historia": "El registro histórico menciona un montículo que sobrevivió a obras de ampliación de 1942. En 2007 no se observó material arqueológico en el área urbanizada."
+    "historia": "El registro histórico menciona un montículo que sobrevivió a obras de ampliación de 1942. En 2007 no se observó material arqueológico en el área urbanizada.",
+    "hallazgos": "El registro menciona modificaciones del aeropuerto y pérdida de evidencia por urbanización.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0003",
@@ -52,7 +55,8 @@
     },
     "antecedentes": "Registrado por Shook en 1952 y revisado por Corado en 2007.",
     "historia": "El reconocimiento histórico señala un estado de conservación favorable y advierte sobre la expansión urbana.",
-    "hallazgos": "Shook atribuyó a Antonio Villacorta el reporte de montículos."
+    "hallazgos": "Villacorta informó a Shook sobre montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0004",
@@ -70,7 +74,8 @@
       "pagina_fin": 10
     },
     "antecedentes": "Duncan Earl registró el sitio en 1975. Corado efectuó una revisión mediante imágenes satelitales en 2008.",
-    "hallazgos": "El registro describe tres estructuras alargadas alrededor de una estructura piramidal."
+    "hallazgos": "Se describieron tres estructuras alargadas asociadas a una piramidal.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0005",
@@ -88,8 +93,9 @@
       "pagina_fin": 12
     },
     "antecedentes": "Shook visitó el sitio en 1943 y Corado realizó un reconocimiento en 2007.",
-    "hallazgos": "La descripción histórica registra dos conjuntos arquitectónicos, unas veinte estructuras y dos patios de pelota de tipo palangana.",
-    "arquitectura": "Se reportan plataformas bajas, modificaciones del terreno y construcciones con rellenos de piedra y talpetate."
+    "hallazgos": "Se registraron unos veinte edificios, dos patios de pelota y plazas.",
+    "arquitectura": "Se reportan plataformas bajas, modificaciones del terreno y construcciones con rellenos de piedra y talpetate.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0006",
@@ -105,7 +111,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 13,
       "pagina_fin": 14
-    }
+    },
+    "hallazgos": "Shook reportó montículos destruidos durante obras del hipódromo.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0007",
@@ -121,7 +129,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 15,
       "pagina_fin": 15
-    }
+    },
+    "hallazgos": "Earl describió estructuras piramidales y plataformas, con daños parciales.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0008",
@@ -137,7 +147,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 16,
       "pagina_fin": 17
-    }
+    },
+    "hallazgos": "Se describió una plaza con patio de pelota, montículo y plataformas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0009",
@@ -153,7 +165,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 18,
       "pagina_fin": 18
-    }
+    },
+    "hallazgos": "Shook registró montículos de piedra y barro y sugirió un posible patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0010",
@@ -169,7 +183,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 19,
       "pagina_fin": 19
-    }
+    },
+    "hallazgos": "Se registraron una pirámide, una estructura alargada y un patio abierto.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0011",
@@ -185,7 +201,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 20,
       "pagina_fin": 21
-    }
+    },
+    "hallazgos": "Una plaza reunía montículos, plataforma y patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0012",
@@ -201,7 +219,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 22,
       "pagina_fin": 22
-    }
+    },
+    "hallazgos": "Se reportaron cerámica de diversas fases, obsidiana y utensilios de molienda.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0013",
@@ -217,7 +237,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 23,
       "pagina_fin": 24
-    }
+    },
+    "hallazgos": "El registro histórico describe un montículo posteriormente desaparecido.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0014",
@@ -233,7 +255,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 25,
       "pagina_fin": 26
-    }
+    },
+    "hallazgos": "Se describió un montículo principal asociado a una plaza y estructuras menores.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0015",
@@ -249,7 +273,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 27,
       "pagina_fin": 27
-    }
+    },
+    "hallazgos": "Se reportaron varios montículos de barro.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0016",
@@ -265,7 +291,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 28,
       "pagina_fin": 29
-    }
+    },
+    "hallazgos": "Se registraron alrededor de catorce montículos organizados en dos plazas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0017",
@@ -281,7 +309,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 30,
       "pagina_fin": 30
-    }
+    },
+    "hallazgos": "La ficha original describe un pozo antiguo.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0018",
@@ -297,7 +327,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 31,
       "pagina_fin": 32
-    }
+    },
+    "hallazgos": "Se reportaron un montículo y un patio de pelota tipo palangana.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0019",
@@ -313,7 +345,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 33,
       "pagina_fin": 34
-    }
+    },
+    "hallazgos": "Se describió un conjunto de montículos asociado a un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0020",
@@ -329,7 +363,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 35,
       "pagina_fin": 36
-    }
+    },
+    "hallazgos": "Tres montículos rodeaban una plaza; se reportó un monumento liso.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0021",
@@ -345,7 +381,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 37,
       "pagina_fin": 37
-    }
+    },
+    "hallazgos": "Se registró una plaza rectangular con montículos, plataforma y patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0022",
@@ -361,7 +399,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 38,
       "pagina_fin": 38
-    }
+    },
+    "hallazgos": "Se describieron unas veintiocho estructuras y un patio abierto.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0023",
@@ -377,7 +417,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 39,
       "pagina_fin": 40
-    }
+    },
+    "hallazgos": "Se registraron plazas, templos gemelos y un patio de pelota abierto.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0024",
@@ -393,7 +435,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 41,
       "pagina_fin": 41
-    }
+    },
+    "hallazgos": "Se describieron unas diez estructuras sobre una plaza acondicionada artificialmente.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0025",
@@ -409,7 +453,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 42,
       "pagina_fin": 43
-    }
+    },
+    "hallazgos": "Se reportó una plaza con un montículo principal y estructuras menores.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0026",
@@ -425,7 +471,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 44,
       "pagina_fin": 45
-    }
+    },
+    "hallazgos": "Tres montículos y un patio de pelota rodeaban una plaza.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0027",
@@ -441,7 +489,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 46,
       "pagina_fin": 47
-    }
+    },
+    "hallazgos": "Se registraron tres montículos y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0028",
@@ -457,7 +507,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 48,
       "pagina_fin": 48
-    }
+    },
+    "hallazgos": "Shook informó sobre cerámica y obsidiana.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0029",
@@ -473,7 +525,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 49,
       "pagina_fin": 49
-    }
+    },
+    "hallazgos": "Se reportó un patio de pelota asociado a montículos cuya observación posterior fue difícil.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0030",
@@ -489,7 +543,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 50,
       "pagina_fin": 51
-    }
+    },
+    "hallazgos": "El registro describe cuatro montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0031",
@@ -505,7 +561,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 52,
       "pagina_fin": 53
-    }
+    },
+    "hallazgos": "Dos montículos y un patio de pelota delimitaban una plaza.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0032",
@@ -521,7 +579,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 54,
       "pagina_fin": 55
-    }
+    },
+    "hallazgos": "Se registraron tres montículos y un patio de pelota alrededor de una plaza.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0033",
@@ -537,7 +597,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 56,
       "pagina_fin": 57
-    }
+    },
+    "hallazgos": "Se reportaron montículos dispersos, lítica y cerámica Las Charcas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0034",
@@ -553,7 +615,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 58,
       "pagina_fin": 58
-    }
+    },
+    "hallazgos": "Se informó sobre materiales arqueológicos en una cueva.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0035",
@@ -569,7 +633,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 59,
       "pagina_fin": 59
-    }
+    },
+    "hallazgos": "Corado describió un montículo con posible función estratégica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0036",
@@ -585,7 +651,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 60,
       "pagina_fin": 60
-    }
+    },
+    "hallazgos": "El registro vincula el asentamiento con Graciela.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0037",
@@ -601,7 +669,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 61,
       "pagina_fin": 61
-    }
+    },
+    "hallazgos": "Se describió una plaza con patio de pelota, montículo y plataforma.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0038",
@@ -617,7 +687,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 62,
       "pagina_fin": 62
-    }
+    },
+    "hallazgos": "La sección de hallazgos no aporta datos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0039",
@@ -633,7 +705,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 63,
       "pagina_fin": 63
-    }
+    },
+    "hallazgos": "La sección de hallazgos no aporta datos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0040",
@@ -649,7 +723,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 64,
       "pagina_fin": 65
-    }
+    },
+    "hallazgos": "Se documentó una estructura de planta octogonal, singular en Mesoamérica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0041",
@@ -665,7 +741,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 66,
       "pagina_fin": 66
-    }
+    },
+    "hallazgos": "Se reportaron montículos de distintos tamaños y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0042",
@@ -681,7 +759,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 67,
       "pagina_fin": 67
-    }
+    },
+    "hallazgos": "Se describieron montículos rectangulares de piedra volcánica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0043",
@@ -697,7 +777,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 68,
       "pagina_fin": 68
-    }
+    },
+    "hallazgos": "Se registraron montículos y materiales cerámicos y líticos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0044",
@@ -713,7 +795,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 69,
       "pagina_fin": 69
-    }
+    },
+    "hallazgos": "Se describió una terraza artificial con estructuras.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0045",
@@ -729,7 +813,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 70,
       "pagina_fin": 70
-    }
+    },
+    "hallazgos": "Se reportaron seis estructuras, patio abierto y plataforma con edificios gemelos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0046",
@@ -745,7 +831,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 71,
       "pagina_fin": 72
-    }
+    },
+    "hallazgos": "Se registraron seis montículos alrededor de una plaza alargada.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0047",
@@ -761,7 +849,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 73,
       "pagina_fin": 73
-    }
+    },
+    "hallazgos": "Se identificó cerámica preclásica de la fase Amatle.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0048",
@@ -777,7 +867,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 74,
       "pagina_fin": 74
-    }
+    },
+    "hallazgos": "Se describieron varios montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0049",
@@ -793,7 +885,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 75,
       "pagina_fin": 76
-    }
+    },
+    "hallazgos": "Se reportó una plaza rectangular con montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0050",
@@ -809,7 +903,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 77,
       "pagina_fin": 78
-    }
+    },
+    "hallazgos": "Se describieron cuatro montículos de barro.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0051",
@@ -825,7 +921,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 79,
       "pagina_fin": 79
-    }
+    },
+    "hallazgos": "Se registraron montículos organizados en plazas cerradas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0052",
@@ -841,7 +939,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 80,
       "pagina_fin": 80
-    }
+    },
+    "hallazgos": "Se reportaron un montículo y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0053",
@@ -857,7 +957,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 81,
       "pagina_fin": 81
-    }
+    },
+    "hallazgos": "Se describieron unos quince montículos en dos plazas y un monumento liso.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0054",
@@ -873,7 +975,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 82,
       "pagina_fin": 82
-    }
+    },
+    "hallazgos": "La ficha original menciona ruinas sin descripción detallada.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0055",
@@ -889,7 +993,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 83,
       "pagina_fin": 84
-    }
+    },
+    "hallazgos": "Se reportaron un montículo y un patio de pelota; un reconocimiento posterior registró cerámica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0056",
@@ -905,7 +1011,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 85,
       "pagina_fin": 86
-    }
+    },
+    "hallazgos": "Se describieron un montículo y una plataforma; los materiales indican ocupación postclásica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0057",
@@ -921,7 +1029,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 87,
       "pagina_fin": 88
-    }
+    },
+    "hallazgos": "Se registraron dos grupos de montículos, uno con plaza y patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0058",
@@ -937,7 +1047,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 89,
       "pagina_fin": 89
-    }
+    },
+    "hallazgos": "Se describió un muro de posible función defensiva.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0059",
@@ -953,7 +1065,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 90,
       "pagina_fin": 90
-    }
+    },
+    "hallazgos": "Se identificó cerámica preclásica Amatle.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0060",
@@ -969,7 +1083,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 91,
       "pagina_fin": 91
-    }
+    },
+    "hallazgos": "Se reportaron cerámica y obsidiana sin observar montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0061",
@@ -985,7 +1101,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 92,
       "pagina_fin": 93
-    }
+    },
+    "hallazgos": "Se registraron montículos y materiales cerámicos y líticos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0062",
@@ -1001,7 +1119,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 94,
       "pagina_fin": 95
-    }
+    },
+    "hallazgos": "Shook describió tres montículos y una estela lisa en 1942.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0063",
@@ -1017,7 +1137,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 96,
       "pagina_fin": 96
-    }
+    },
+    "hallazgos": "La sección de hallazgos no aporta datos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0064",
@@ -1033,7 +1155,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 97,
       "pagina_fin": 97
-    }
+    },
+    "hallazgos": "Se describió una plaza con montículos piramidales y patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0065",
@@ -1049,7 +1173,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 98,
       "pagina_fin": 99
-    }
+    },
+    "hallazgos": "Se registraron tres montículos y un patio de pelota asociados a una plaza.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0066",
@@ -1065,7 +1191,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 100,
       "pagina_fin": 100
-    }
+    },
+    "hallazgos": "Se reportó cerámica Chinautla.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0067",
@@ -1081,7 +1209,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 101,
       "pagina_fin": 101
-    }
+    },
+    "hallazgos": "Se registraron montículos bajos y patio de pelota; Shook informó de su destrucción en 1942.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0068",
@@ -1097,7 +1227,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 102,
       "pagina_fin": 102
-    }
+    },
+    "hallazgos": "Se describió una colección de obsidiana y cerámica Esperanza, sin montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0069",
@@ -1113,7 +1245,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 103,
       "pagina_fin": 103
-    }
+    },
+    "hallazgos": "La ficha de Shook no ofrece descripción detallada del sitio.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0070",
@@ -1129,7 +1263,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 104,
       "pagina_fin": 105
-    }
+    },
+    "hallazgos": "Se describieron dos conjuntos con plazas y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0071",
@@ -1145,7 +1281,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 106,
       "pagina_fin": 107
-    }
+    },
+    "hallazgos": "Se registraron dos montículos y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0072",
@@ -1161,7 +1299,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 108,
       "pagina_fin": 108
-    }
+    },
+    "hallazgos": "Se reportó un grupo de montículos con posible función estratégica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0073",
@@ -1177,7 +1317,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 109,
       "pagina_fin": 110
-    }
+    },
+    "hallazgos": "Se describió un montículo principal y una plaza rodeada de estructuras bajas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0074",
@@ -1193,7 +1335,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 111,
       "pagina_fin": 112
-    }
+    },
+    "hallazgos": "Se registraron un montículo y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0075",
@@ -1209,7 +1353,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 113,
       "pagina_fin": 114
-    }
+    },
+    "hallazgos": "Se describieron dos montículos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0076",
@@ -1225,7 +1371,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 115,
       "pagina_fin": 116
-    }
+    },
+    "hallazgos": "Se reportaron unos diez montículos y se sugirió la posible presencia de templos gemelos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0077",
@@ -1241,7 +1389,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 117,
       "pagina_fin": 117
-    }
+    },
+    "hallazgos": "Se registraron dos montículos pequeños.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0078",
@@ -1257,7 +1407,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 118,
       "pagina_fin": 119
-    }
+    },
+    "hallazgos": "Se describieron estructuras asociadas a un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0079",
@@ -1273,7 +1425,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 120,
       "pagina_fin": 120
-    }
+    },
+    "hallazgos": "Se reportaron unos veinticinco montículos de piedra y materiales cerámicos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0080",
@@ -1289,7 +1443,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 121,
       "pagina_fin": 122
-    }
+    },
+    "hallazgos": "Se documentaron arte rupestre, cerámica, arquitectura y materiales líticos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0081",
@@ -1305,7 +1461,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 123,
       "pagina_fin": 123
-    }
+    },
+    "hallazgos": "El registro menciona un montículo ilustrado históricamente, ya desaparecido al momento de la visita de Shook.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0082",
@@ -1321,7 +1479,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 124,
       "pagina_fin": 124
-    }
+    },
+    "hallazgos": "La ficha no contiene descripción del sitio.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0083",
@@ -1337,7 +1497,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 125,
       "pagina_fin": 125
-    }
+    },
+    "hallazgos": "Se registró un antiguo taller de obsidiana con cerámica y lascas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0084",
@@ -1353,7 +1515,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 126,
       "pagina_fin": 127
-    }
+    },
+    "hallazgos": "Se describieron dos montículos pequeños y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0085",
@@ -1369,7 +1533,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 128,
       "pagina_fin": 128
-    }
+    },
+    "hallazgos": "El reconocimiento no encontró evidencia arqueológica y consideró desaparecido el sitio.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0086",
@@ -1385,7 +1551,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 129,
       "pagina_fin": 130
-    }
+    },
+    "hallazgos": "Se reportaron unos diez montículos dispersos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0087",
@@ -1401,7 +1569,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 131,
       "pagina_fin": 131
-    }
+    },
+    "hallazgos": "Shook describió montículos afectados por erosión agrícola y materiales cerámicos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0088",
@@ -1417,7 +1587,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 132,
       "pagina_fin": 132
-    }
+    },
+    "hallazgos": "Se registraron diez montículos alrededor de una plaza mediante observación aérea.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0089",
@@ -1433,7 +1605,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 133,
       "pagina_fin": 136
-    }
+    },
+    "hallazgos": "El inventario describe alrededor de doscientos montículos y abundante evidencia escultórica y cerámica.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0090",
@@ -1449,7 +1623,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 137,
       "pagina_fin": 137
-    }
+    },
+    "hallazgos": "Se registraron siete estructuras, incluidas plataformas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0091",
@@ -1465,7 +1641,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 138,
       "pagina_fin": 139
-    }
+    },
+    "hallazgos": "Se describieron un montículo y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0092",
@@ -1481,7 +1659,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 140,
       "pagina_fin": 140
-    }
+    },
+    "hallazgos": "Se reportaron montículos distribuidos en plazas cerradas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0093",
@@ -1497,7 +1677,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 141,
       "pagina_fin": 141
-    }
+    },
+    "hallazgos": "Shook recogió un informe de Osborne de 1939 sobre ruinas de un asentamiento postclásico kaqchikel.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0094",
@@ -1513,7 +1695,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 142,
       "pagina_fin": 143
-    }
+    },
+    "hallazgos": "Se describieron cuatro montículos alrededor de una plaza, posiblemente asociados a San Antonio Frutal.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0095",
@@ -1529,7 +1713,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 144,
       "pagina_fin": 144
-    }
+    },
+    "hallazgos": "La ficha recoge un reporte de ruinas sin descripción detallada.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0096",
@@ -1545,7 +1731,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 145,
       "pagina_fin": 146
-    }
+    },
+    "hallazgos": "Se registraron un montículo y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0097",
@@ -1561,7 +1749,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 147,
       "pagina_fin": 148
-    }
+    },
+    "hallazgos": "Se describió una pirámide central rodeada de plataformas bajas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0098",
@@ -1577,7 +1767,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 149,
       "pagina_fin": 149
-    }
+    },
+    "hallazgos": "Se reportaron depósitos arqueológicos en forma de botella durante excavaciones de infraestructura.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0099",
@@ -1593,7 +1785,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 150,
       "pagina_fin": 150
-    }
+    },
+    "hallazgos": "Se describieron montículos de posible función de vigilancia y materiales cerámicos y líticos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0100",
@@ -1609,7 +1803,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 151,
       "pagina_fin": 151
-    }
+    },
+    "hallazgos": "La ficha no detalla información del sitio.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0101",
@@ -1625,7 +1821,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 152,
       "pagina_fin": 153
-    }
+    },
+    "hallazgos": "Se registraron entre veinte y treinta montículos asociados a una plaza principal.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0102",
@@ -1641,7 +1839,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 154,
       "pagina_fin": 154
-    }
+    },
+    "hallazgos": "La sección de hallazgos no aporta datos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0103",
@@ -1657,7 +1857,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 155,
       "pagina_fin": 156
-    }
+    },
+    "hallazgos": "Se describió un montículo principal y dos plazas con estructuras piramidales y plataformas.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0104",
@@ -1673,7 +1875,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 157,
       "pagina_fin": 157
-    }
+    },
+    "hallazgos": "El registro corresponde a una fuente de piedras semipreciosas, no a un asentamiento.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0105",
@@ -1689,7 +1893,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 158,
       "pagina_fin": 159
-    }
+    },
+    "hallazgos": "La sección de hallazgos no aporta datos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0106",
@@ -1705,7 +1911,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 160,
       "pagina_fin": 160
-    }
+    },
+    "hallazgos": "Se describieron montículos piramidales y estructuras menores.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0107",
@@ -1721,7 +1929,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 161,
       "pagina_fin": 162
-    }
+    },
+    "hallazgos": "Se registró una plaza rectangular con montículos y monumentos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0108",
@@ -1737,7 +1947,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 163,
       "pagina_fin": 163
-    }
+    },
+    "hallazgos": "Se describieron montículos alrededor de una plaza y un patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0109",
@@ -1753,7 +1965,9 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 164,
       "pagina_fin": 164
-    }
+    },
+    "hallazgos": "Se reportaron unas quince estructuras, una plaza y un posible patio de pelota.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   },
   {
     "id": "GT-GUA-F0110",
@@ -1769,6 +1983,8 @@
       "documento": "Guatemala.pdf",
       "pagina_inicio": 165,
       "pagina_fin": 165
-    }
+    },
+    "hallazgos": "Shook informó sobre varios montículos bajos.",
+    "revision_contenido": "Síntesis preliminar del apartado de hallazgos; consultar fuente original."
   }
 ]
