@@ -1,0 +1,610 @@
+[
+  {
+    "id": "GT-GUA-F0030",
+    "nombre": "Contreras",
+    "geometry": null,
+    "municipio": "Amatitlán",
+    "departamento": "Guatemala",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-00390f9c-8236-480b-9a16-272b4226eba6",
+    "nombre": "Finca La Suiza",
+    "geometry": null,
+    "municipio": "San Lucas Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-01c7bbd4-1abd-4115-b25d-79de4855ec52",
+    "nombre": "Anonapa",
+    "geometry": null,
+    "municipio": "Santo Domingo Xenacoj",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-06a60199-c9ff-4979-baf0-426f11e5db5e",
+    "nombre": "El Peñol",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-07fbc62f-7d65-41d8-9394-5e08dfccd171",
+    "nombre": "Magdalena",
+    "geometry": null,
+    "municipio": "Magdalena Milpas Altas",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-1a209866-cfe8-4bbf-9d9d-fd8794f352ae",
+    "nombre": "Nimajuyu 2",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-1d2ee146-bca2-4c2b-9f6d-ee0c0d00383e",
+    "nombre": "Las Victorias",
+    "geometry": null,
+    "municipio": "Jocotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-1d385cb4-69f5-484f-9ade-439d557bc701",
+    "nombre": "Manzanales",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-1fee7273-4d78-41f2-b4c4-3e0422ae9fd0",
+    "nombre": "Xaraxong",
+    "geometry": null,
+    "municipio": "San Bartolomé Milpas Altas",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-21db8189-b867-4054-9bd6-9d36b2ffb068",
+    "nombre": "San Miguel Escobar",
+    "geometry": null,
+    "municipio": "Ciudad Vieja",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-232ed94a-425b-433a-8e4c-30276e918123",
+    "nombre": "Florencia",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-2452bad9-771d-43d4-ace2-acf99dd8ff86",
+    "nombre": "Los Bordos",
+    "geometry": null,
+    "municipio": "Santo Domingo Xenacoj",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-2703fa52-89d4-454b-a4a2-d92d4a52a388",
+    "nombre": "Terreno / Terrenos",
+    "geometry": null,
+    "municipio": "Ciudad Vieja",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-2fc4dd59-057f-481f-8804-344ab1d82296",
+    "nombre": "Asentamiento Garita T.",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-30debf89-0664-467b-abc0-cc36018b1812",
+    "nombre": "San Martineca IV",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-32ac7cc5-302a-4a7c-be24-be96a5935c58",
+    "nombre": "Finca Carmona",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-34780d50-61ce-457f-8bbc-e8077f551c93",
+    "nombre": "Los altillos",
+    "geometry": null,
+    "municipio": "Alotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-3652b4fc-ec67-46a9-b3b8-83e4572f16af",
+    "nombre": "Guachipilin",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-3e3d2e83-f6c8-47c0-b780-31043e562637",
+    "nombre": "Tunino",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-3f9a39e6-554c-44fe-8d0f-af4fe1810feb",
+    "nombre": "Chacaya",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-465a5392-e8e0-4cdf-a6aa-6214242b3803",
+    "nombre": "Los Camotales/ Camatales",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-48e35593-f4e6-4c28-bdc8-ac449be4c819",
+    "nombre": "Zacat",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-49b73775-0780-4eb7-bbf2-a8fd80583f62",
+    "nombre": "San Felipe de Jesús",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-4c5329f7-9d3c-46ae-89d2-8ae5615033e0",
+    "nombre": "Ramos / Santa Rosa",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-4d029d2c-62d0-4abf-82ec-b775c6930f2c",
+    "nombre": "Los Pinos",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-4e2b752f-3d13-4dbd-b3e9-f069babb0eb7",
+    "nombre": "Jauja",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-4f2fd654-d943-4f31-b8c7-006279b538b1",
+    "nombre": "Pavón",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-5bfa1798-625a-4f53-9457-aca217d7069f",
+    "nombre": "Palo Verde",
+    "geometry": null,
+    "municipio": "Alotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-5bfd89b9-63d6-43da-a57f-e09fcf921f30",
+    "nombre": "San Martineca I",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-5c085a72-bdd8-487a-8433-b9c7747550ec",
+    "nombre": "Potrero",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-5df21a1c-ba7a-4232-bf0a-66eb73df0ec7",
+    "nombre": "Tepexco",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-6316f395-8c2d-454e-a6cc-db699108ccd7",
+    "nombre": "San Roberto",
+    "geometry": null,
+    "municipio": "Santo Domingo Xenacoj",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-7444a6b5-7d2a-40d8-ae26-d0cbba655b87",
+    "nombre": "Santa María de Jesús",
+    "geometry": null,
+    "municipio": "Santa María De Jesús",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-74a14d41-89c5-4f49-a5a3-20294dfec3ef",
+    "nombre": "Salazar",
+    "geometry": null,
+    "municipio": "Santa Lucía Milpas Altas",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-74e68b42-2e3b-4c79-949e-67f04a554906",
+    "nombre": "San Martineca III",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-78426f58-a757-41a9-bd43-cd91f3400be4",
+    "nombre": "El Hato",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-7851b165-542e-47c8-b1ff-2524ab1e50f0",
+    "nombre": "Tzanjay",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-795bb4da-aa13-495e-a027-c7238af244b5",
+    "nombre": "Portal",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-7bf68cf6-e23e-49c0-b018-31e5a86aa7a9",
+    "nombre": "Pompeya",
+    "geometry": null,
+    "municipio": "Ciudad Vieja",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-7c43c319-7d4e-4bcb-b694-71893d1b654c",
+    "nombre": "Chitak Tzak",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-7d18fde2-9efb-409d-9572-fcad6400f753",
+    "nombre": "Rucal",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-7d748a37-3045-4c1a-8d92-043534a8bacb",
+    "nombre": "Cerro Rejon",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8074bcf8-ec8f-4933-b1e4-52bdbca993ff",
+    "nombre": "Rio Sumpango",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-8285d087-56f3-4431-8d26-c351632433ce",
+    "nombre": "Chuculúm I y II",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8845f41a-dff4-4d11-9a2b-e13e465060df",
+    "nombre": "El Tunico",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8afcdd0f-eaf7-4b4a-a98d-650c334cb844",
+    "nombre": "Santiago",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8bbb0124-e5b1-48ef-b09f-3214562387da",
+    "nombre": "Río Sumpango",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8bcc9fb5-45c5-4334-9339-fa14491d04a3",
+    "nombre": "(San Luis) Aguacatepeque",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-8fef5935-4056-43e3-95aa-20b8e2f7787f",
+    "nombre": "Sacatepéquez II",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-9061674e-5e4a-4158-8891-63a877256de0",
+    "nombre": "San Lucas Sacatepéquez",
+    "geometry": null,
+    "municipio": "San Lucas Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-92148c7e-4c31-4b52-a5ef-b75f65ead797",
+    "nombre": "Antigua",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-934f5866-d246-48de-a65b-ed9845fc81ec",
+    "nombre": "La Azotea",
+    "geometry": null,
+    "municipio": "Jocotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-94bf756a-1bd0-4c11-a0af-407a7b00c4d3",
+    "nombre": "El Portal",
+    "geometry": null,
+    "municipio": "Jocotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-94eb974b-1836-4799-a7d1-5f5c978dbdf8",
+    "nombre": "Chuyá",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-95a1f56f-1961-4a1a-be15-a80932350b77",
+    "nombre": "Chiponquin",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-9745ef16-c6fa-4dd7-a14f-3f2ca471736b",
+    "nombre": "Pastores",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-9cd6cf43-d46b-4db9-b615-d20601cff19e",
+    "nombre": "Santa María Cauque",
+    "geometry": null,
+    "municipio": "Santiago Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-a008b28c-7a84-4d1f-87fa-9951b6830d76",
+    "nombre": "Alux / Chilayón",
+    "geometry": null,
+    "municipio": "San Lucas Sacatepéquez",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-a4f51cb2-d085-4d70-aedc-c5440b02b49c",
+    "nombre": "Salazar",
+    "geometry": null,
+    "municipio": "Magdalena Milpas Altas",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-a824f867-58f1-4024-b623-9b4fd63de1da",
+    "nombre": "San Martineca II",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-b4c01474-56fa-493a-bbf2-9f12d208d978",
+    "nombre": "La Chacra",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-b7c19404-3527-493b-8d24-6639437c12bc",
+    "nombre": "Yalu",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-bf826732-c2a8-49ec-bfab-adfabd53cbd7",
+    "nombre": "San Lorenzo (Los cerritos)",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-bfbca812-b4a1-484a-bc38-163619b7f88f",
+    "nombre": "El Carrizo",
+    "geometry": null,
+    "municipio": "Santo Domingo Xenacoj",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-c02e7883-d7d3-45f2-8be6-d06c5f6c94b8",
+    "nombre": "Alotenango",
+    "geometry": null,
+    "municipio": "Alotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-c9e7e67a-70a2-4157-8cee-4f3e0b971c3e",
+    "nombre": "Fuego",
+    "geometry": null,
+    "municipio": "Alotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-cdcfcd48-fc6e-468c-b0af-3da91e884fee",
+    "nombre": "La Casa de las Golondrinas o Urías",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-d5d35953-3d5a-40ff-a675-12d4dc5f6ae1",
+    "nombre": "Tejarcito",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-e1eaec0c-bb65-4f13-a9e2-0c3ed5c743e7",
+    "nombre": "Los Venados",
+    "geometry": null,
+    "municipio": "Antigua Guatemala",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-e363b9ae-fc10-4660-bf39-ac5ad8dfd0cc",
+    "nombre": "San Luis",
+    "geometry": null,
+    "municipio": "Pastores",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-ed245b2c-5f80-450d-8c05-6baa660e7895",
+    "nombre": "Palo Gacho",
+    "geometry": null,
+    "municipio": "Santa Lucía Milpas Altas",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-ed6cb94a-d7ee-417b-aca1-3a7297166f9d",
+    "nombre": "Aguatepeque",
+    "geometry": null,
+    "municipio": "Alotenango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-edb3f113-0ab6-410c-b310-f2ac03bd3955",
+    "nombre": "Sacatepéquez I",
+    "geometry": null,
+    "municipio": "Sumpango",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-f44a9ad4-c90d-43ff-bff4-202659f69ab0",
+    "nombre": "Santo Domingo Xenacoj",
+    "geometry": null,
+    "municipio": "Santo Domingo Xenacoj",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  },
+  {
+    "id": "GT-N-f4ba2b7c-0deb-47e6-96af-6594fd55623e",
+    "nombre": "Nimajuyu",
+    "geometry": null,
+    "municipio": null,
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "departamental"
+  },
+  {
+    "id": "GT-N-ff52a7b4-f352-4f9b-88e1-5c5b211a87f7",
+    "nombre": "Urías",
+    "geometry": null,
+    "municipio": "Ciudad Vieja",
+    "departamento": "Sacatepéquez",
+    "precision_geografica": "municipal"
+  }
+]
