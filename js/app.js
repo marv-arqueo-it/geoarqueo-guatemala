@@ -9,16 +9,24 @@ const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<
 function combinarCatalogos(base,autorizados){
  if(!Array.isArray(base)||!Array.isArray(autorizados))throw Error('Catálogos inválidos');
  const claves=['id','nombre','departamento','municipio','precision_geografica','geometry'];
- const ids=new Set(base.map(r=>r.id));
- if(ids.size!==base.length)throw Error('Identificadores históricos duplicados');
- const nuevos=autorizados.map(r=>{
+ const historicos=new Map(base.map(r=>[r.id,r]));
+ if(historicos.size!==base.length)throw Error('Identificadores históricos duplicados');
+ const vistos=new Set(),nuevos=[];
+ for(const r of autorizados){
   if(!r||typeof r!=='object'||Array.isArray(r)||Object.keys(r).length!==claves.length||!claves.every(k=>Object.hasOwn(r,k)))throw Error('Publicación fuera del esquema autorizado');
-  if(typeof r.id!=='string'||!/^GT-[A-Za-z0-9-]+$/.test(r.id)||ids.has(r.id))throw Error('Identificador público inválido o duplicado');
+  if(typeof r.id!=='string'||!/^GT-[A-Za-z0-9-]+$/.test(r.id)||vistos.has(r.id))throw Error('Identificador público inválido o duplicado');
+  vistos.add(r.id);
   if(typeof r.nombre!=='string'||!r.nombre.trim()||typeof r.departamento!=='string'||!r.departamento.trim()||(r.municipio!==null&&(typeof r.municipio!=='string'||!r.municipio.trim())))throw Error('Datos territoriales inválidos');
-  if(r.geometry!==null||r.precision_geografica!=='municipal')throw Error('Precisión pública no permitida');
-  ids.add(r.id);
-  return {id:r.id,nombre:r.nombre,departamento:r.departamento,municipio:r.municipio,geometry:null,precision_geografica:r.municipio?'municipal':'departamental',periodo:'No determinado',descripcion:(r.municipio||r.departamento)+' · Información territorial autorizada',publicacion_gestor:true};
- });
+  if(r.geometry!==null||!['municipal','departamental'].includes(r.precision_geografica)||(r.municipio!==null&&r.precision_geografica!=='municipal'))throw Error('Precisión pública no permitida');
+  // Una autorización del Gestor sobre una ficha histórica no crea otra ficha
+  // ni modifica el catálogo original. Un conflicto de identidad se bloquea.
+  const anterior=historicos.get(r.id);
+  if(anterior){
+   if(anterior.nombre!==r.nombre||anterior.departamento!==r.departamento)throw Error('Conflicto de identidad con el inventario histórico');
+   continue;
+  }
+  nuevos.push({id:r.id,nombre:r.nombre,departamento:r.departamento,municipio:r.municipio,geometry:null,precision_geografica:r.municipio?'municipal':'departamental',periodo:'No determinado',descripcion:(r.municipio||r.departamento)+' · Información territorial autorizada',publicacion_gestor:true});
+ }
  return [...base,...nuevos];
 }
 async function cargarPublicacionesAutorizadas(base){
