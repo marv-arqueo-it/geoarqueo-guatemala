@@ -25,3 +25,19 @@ assert.throws(()=>comb(base,[prueba,prueba]));
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/sitios-autorizados.json'),'utf8'));
 comb(base,data);
 console.log('Catálogo autorizado: verificaciones OK. Base previa:',base.length);
+
+const {validate}=require('../scripts/importar_publicaciones.cjs');
+const deps=[{properties:{shapeName:'Sacatepéquez'}}];
+const muns=[{properties:{departamento:'Sacatepéquez',municipio:'Antigua Guatemala'}}];
+const sinMunicipio={...prueba,id:'GT-PRUEBA-F0002',municipio:null,precision_geografica:'departamental'};
+const expected={departamento:'Sacatepéquez',municipal:1,departamental:1,total:2};
+assert.equal(validate(base,[prueba,sinMunicipio],deps,muns,expected).total_geoportal,base.length+2);
+assert.throws(()=>validate(base,[prueba],deps,muns,expected));
+assert.throws(()=>validate(base,[{...prueba,municipio:'NO EXISTE'},sinMunicipio],deps,muns,expected));
+assert.throws(()=>validate(base,[{...prueba,geometry:{type:'Point',coordinates:[0,0]}},sinMunicipio],deps,muns,expected));
+assert.equal(comb(base,[sinMunicipio]).length,base.length+1); // reemplazo elimina autorización anterior.
+ctx.L={geoJSON:f=>({getBounds:()=>({isValid:()=>true,getCenter:()=>f.properties.testPoint})})};
+vm.runInContext("municipalFeatures=[{properties:{departamento:'Sacatepéquez',municipio:'Antigua Guatemala',testPoint:'referencia-a'}},{properties:{departamento:'Otro',municipio:'Antigua Guatemala',testPoint:'referencia-b'}}]",ctx);
+assert.equal(ctx.territoryPoint('Sacatepéquez','Antigua Guatemala'),'referencia-a');
+assert.equal(ctx.territoryPoint('Otro','Antigua Guatemala'),'referencia-b');
+console.log('Importación y referencia nacional: verificaciones OK.');
