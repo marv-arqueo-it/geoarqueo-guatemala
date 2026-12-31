@@ -29,19 +29,88 @@ function combinarCatalogos(base,autorizados){
  }
  return [...base,...nuevos];
 }
+// ETL-15F: documentación pública separada del catálogo territorial.
+const camposDocumentales={
+ region:'Región',temporalidad:'Temporalidad',primer_reporte:'Primer reporte',
+ antecedentes:'Antecedentes',historia:'Historia',hallazgos:'Hallazgos arqueológicos',
+ arquitectura:'Arquitectura',distribucion_espacial:'Distribución espacial',bibliografia:'Bibliografía'
+};
+const tiposDocumentales=['edificios','plazas','juego_pelota','monumentos','arte_rupestre'];
+const estadosDocumentales={
+ documentado:'Documentado históricamente',
+ no_identificado:'No identificado en la documentación consultada',
+ sin_informacion:'Sin información documental',
+ destruccion_reportada:'Destrucción reportada en la documentación'
+};
+function objetoPublico(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
+function textoPublicable(x,max){
+ // Refuerzo del contrato de exportación; no sustituye la revisión humana.
+ return typeof x==='string'&&x.trim().length>0&&Array.from(x.trim()).length<=max
+  && !/https?:\/\/|www[.]|@|aportes-privados|service_role|[a-z]:[\\/]|[0-9]{2,3}[.][0-9]{4,}|[0-9]{1,3}[°º]|[0-9]{6,}[\s,;]+[0-9]{6,}|\x00/i.test(x);
+}
+function validarDocumentacion(lista,territoriales){
+ if(!Array.isArray(lista)||!Array.isArray(territoriales))throw Error('Documentación autorizada inválida');
+ const ids=new Set(territoriales.map(r=>r.id)), vistos=new Set();
+ const resultado=new Map();
+ for(const d of lista){
+  if(!objetoPublico(d)||Object.keys(d).length!==4||!['id','campos','caracteristicas','referencia'].every(k=>Object.hasOwn(d,k)))
+   throw Error('Documento fuera del esquema público');
+  if(typeof d.id!=='string'||!/^GT-[A-Za-z0-9-]+$/.test(d.id)||!ids.has(d.id)||vistos.has(d.id))
+   throw Error('Documento duplicado o sin autorización territorial');
+  if(!objetoPublico(d.campos)||!objetoPublico(d.caracteristicas)||!textoPublicable(d.referencia,1500))
+   throw Error('Contenido documental inválido');
+  const entries=Object.entries(d.campos), features=Object.entries(d.caracteristicas);
+  if(entries.length+features.length<1||entries.length+features.length>14)
+   throw Error('Selección documental inválida');
+  if(entries.some(([k,v])=>!Object.hasOwn(camposDocumentales,k)||!textoPublicable(v,5000))
+   ||features.some(([k,v])=>!tiposDocumentales.includes(k)||typeof v!=='string'||!Object.hasOwn(estadosDocumentales,v)))
+   throw Error('Campo, estado o texto documental fuera del contrato');
+  vistos.add(d.id);
+  resultado.set(d.id,{id:d.id,campos:Object.fromEntries(entries),caracteristicas:Object.fromEntries(features),referencia:d.referencia});
+ }
+ return resultado;
+}
+function combinarDocumentacion(catalogo,territoriales,lista){
+ const docs=validarDocumentacion(lista,territoriales), ids=new Set(catalogo.map(r=>r.id));
+ if([...docs.keys()].some(id=>!ids.has(id)))throw Error('Documento sin ficha del catálogo');
+ return catalogo.map(r=>{
+  const d=docs.get(r.id);
+  if(!d)return r;
+  // El inventario histórico y su matriz mantienen sus valores originales;
+  // la nueva autorización se muestra como documentación complementaria.
+  if(!r.publicacion_gestor)return {...r,documentacion_gestor:d};
+  const periodo=d.campos.temporalidad||r.periodo;
+  return {...r,documentacion_gestor:d,periodo,
+   descripcion:(r.municipio||r.departamento)+' · '+(d.campos.temporalidad||'Información documental autorizada')};
+ });
+}
 async function cargarPublicacionesAutorizadas(base){
  const status=$('publication-status');
+ let territoriales,lista;
  try{
   const respuesta=await fetch('data/sitios-autorizados.json',{cache:'no-cache'});
   if(!respuesta.ok)throw Error('HTTP '+respuesta.status);
-  const lista=combinarCatalogos(base,await respuesta.json());
-  if(status)status.textContent=(lista.length-base.length)+' fichas adicionales autorizadas.';
-  return lista;
+  territoriales=await respuesta.json();
+  lista=combinarCatalogos(base,territoriales);
  }catch(error){if(status)status.textContent='No se pudo cargar el catálogo adicional autorizado; se conserva el inventario anterior.';console.warn(error);return base}
+ const total=(lista.length-base.length)+' fichas adicionales autorizadas.';
+ try{
+  const respuesta=await fetch('data/documentacion-autorizada.json',{cache:'no-cache'});
+  if(!respuesta.ok)throw Error('HTTP '+respuesta.status);
+  const documentos=await respuesta.json();
+  const resultado=combinarDocumentacion(lista,territoriales,documentos);
+  if(status)status.textContent=total+' '+documentos.length+' fichas con documentación autorizada por el Gestor.';
+  return resultado;
+ }catch(error){
+  // Ante un archivo documental inválido o desincronizado, no mostrar ninguno
+  // de sus textos. Se mantiene la información territorial y el legado.
+  if(status)status.textContent=total+' Documentación adicional no disponible.';
+  console.warn(error);return lista;
+ }
 }
 
 function card(r){return `<article class="site-card"><div class="art" aria-hidden="true">⌖</div><div class="inside"><span class="tag">Ficha documental</span><h3>${escapeText(r.nombre)}</h3><p>${escapeText(r.descripcion)}</p><button type="button" data-id="${escapeText(r.id)}">Consultar ficha →</button></div></article>`;}
-function openRecord(id){const r=records.find(x=>x.id===id);if(!r)return;$('dialog-title').textContent=r.nombre;$('dialog-location').textContent=r.departamento+', '+(r.municipio||'Municipio no determinado');$('dialog-description').textContent=r.descripcion;const fields=r.publicacion_gestor?[['Código',r.id],['Departamento',r.departamento],['Municipio',r.municipio],['Precisión',r.precision_geografica],['Origen','GeoArqueo Gestor – información autorizada'],['Referencia documental','No incluida en la exportación pública']]:[['Código',r.id],['Departamento',r.departamento],['Municipio',r.municipio],['Temporalidad',r.periodo],['Región',r.region],['Primer reporte',r.primer_reporte||'No determinado'],['Precisión',r.precision_geografica],['Obra','Investigaciones arqueológicas en Guatemala: Inventario por departamentos de sitios arqueológicos'],['Institución','Departamento de Investigaciones Arqueológicas, Históricas y Antropológicas'],['Referencia',`${r.fuente.documento} · páginas PDF ${r.fuente.pagina_inicio}–${r.fuente.pagina_fin}`],['Sistematización','GeoArqueo Guatemala – Arqueología Guatemalteca']];$('dialog-fields').replaceChildren();for(const [k,v] of fields){const dt=document.createElement('dt');dt.textContent=k;const dd=document.createElement('dd');dd.textContent=v??'No determinado';$('dialog-fields').append(dt,dd)}renderFicheSections(r);$('site-dialog').showModal()}
+function openRecord(id){const r=records.find(x=>x.id===id);if(!r)return;$('dialog-title').textContent=r.nombre;$('dialog-location').textContent=r.departamento+', '+(r.municipio||'Municipio no determinado');$('dialog-description').textContent=r.descripcion;const c=r.documentacion_gestor?.campos||{};const fields=r.publicacion_gestor?[['Código',r.id],['Departamento',r.departamento],['Municipio',r.municipio],...['temporalidad','region','primer_reporte'].filter(k=>Object.hasOwn(c,k)).map(k=>[camposDocumentales[k],c[k]]),['Precisión',r.precision_geografica],['Origen','GeoArqueo Gestor – información autorizada'],['Referencia documental',r.documentacion_gestor?.referencia||'No incluida en la exportación pública']]:[['Código',r.id],['Departamento',r.departamento],['Municipio',r.municipio],['Temporalidad',r.periodo],['Región',r.region],['Primer reporte',r.primer_reporte||'No determinado'],['Precisión',r.precision_geografica],['Obra','Investigaciones arqueológicas en Guatemala: Inventario por departamentos de sitios arqueológicos'],['Institución','Departamento de Investigaciones Arqueológicas, Históricas y Antropológicas'],['Referencia',`${r.fuente.documento} · páginas PDF ${r.fuente.pagina_inicio}–${r.fuente.pagina_fin}`],['Sistematización','GeoArqueo Guatemala – Arqueología Guatemalteca']];$('dialog-fields').replaceChildren();for(const [k,v] of fields){const dt=document.createElement('dt');dt.textContent=k;const dd=document.createElement('dd');dd.textContent=v??'No determinado';$('dialog-fields').append(dt,dd)}renderFicheSections(r);$('site-dialog').showModal()}
 function filtered(){const q=normalize($('search').value),d=$('department').value,m=$('municipality').value,p=$('period').value;return records.filter(r=>(!$('arqueo-feature')?.value||hasFeature(r,$('arqueo-feature').value))&&(!q||normalize(`${r.nombre} ${r.departamento} ${r.municipio||''}`).includes(q))&&(!d||normalize(r.departamento)===normalize(d))&&(!m||normalize(r.municipio)===normalize(m))&&(!p||r.periodo===p))}
 
 /* Referencias aproximadas de cabeceras municipales, NO coordenadas arqueológicas. */
@@ -95,10 +164,36 @@ function csvCell(v){let s=String(v??'');if(/^[\s\uFEFF]*[=+\-@]/.test(s)||/^[\t\
 function exportCsv(rows){const keys=['id','nombre','departamento','municipio','periodo','precision_geografica'];return '\uFEFF'+[keys.map(csvCell).join(';'),...rows.map(r=>keys.map(k=>csvCell(r[k])).join(';'))].join('\r\n')}
 function initAnalysis(){const opts=territories(records);for(const id of ['compare-a','compare-b']){const el=$(id);el.replaceChildren();for(const [v,label] of opts)el.add(new Option(label,v));el.addEventListener('change',compareRender)}if(opts.length>1)$('compare-b').selectedIndex=1;compareRender();$('export-csv').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([exportCsv(filtered())],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='geoarqueo-guatemala.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});$('print-report').addEventListener('click',()=>{$('report-date').textContent='Generado: '+new Date().toLocaleString('es-GT');window.print()})}
 
-function renderFicheSections(r){const root=$('dialog-sections');root.replaceChildren();if(r.publicacion_gestor){const p=document.createElement('p');p.textContent='Se muestran únicamente los campos territoriales autorizados. Las fuentes, características detalladas e imágenes se conservan en el gestor privado.';root.append(p);return;}for(const [title,keys] of [['Antecedentes e historia',['antecedentes','historia']],['Hallazgos arqueológicos',['hallazgos']],['Arquitectura y distribución espacial',['arquitectura','distribucion_espacial']],['Características arqueológicas',['monumentos','juego_pelota','edificios','arte_rupestre','plazas']],['Galería documental',[]],['Referencias bibliográficas',['bibliografia']]]){const d=document.createElement('details');d.className='fiche-section';const summary=document.createElement('summary');summary.textContent=title;d.append(summary);if(title==='Características arqueológicas'){for(const [i,label] of archaeologyLabels.entries()){const p=document.createElement('p');p.textContent=label+': '+(hasFeature(r,i)?'Documentado históricamente':'Sin confirmación positiva en la matriz');d.append(p)}root.append(d);continue}if(title==='Galería documental'){const p=document.createElement('p');p.textContent='Material gráfico del inventario original. Selecciona una imagen para ampliarla. Créditos y derechos de reproducción sujetos a revisión.';d.append(p);fetch('data/galeria-guatemala.json').then(res=>{if(!res.ok)throw Error('inventario');return res.json()}).then(items=>{const matches=items.filter(x=>x.id===r.id);if(!matches.length){p.textContent='No se han incorporado referencias gráficas para esta ficha.';return}for(const item of matches){const q=document.createElement('p');q.textContent='Figura documental · página PDF '+item.pagina_pdf+' · '+(item.credito?'© '+item.credito:'Crédito pendiente de identificar');const figure=document.createElement('figure');figure.style.margin='12px 0';const link=document.createElement('a');link.href=item.archivo;link.target='_blank';link.rel='noopener noreferrer';const img=document.createElement('img');img.src=item.archivo;img.alt='Figura documental de '+r.nombre+' — página '+item.pagina_pdf;img.loading='lazy';img.style.cssText='display:block;max-width:100%;height:auto;margin:auto;border-radius:6px';link.append(img);figure.append(link,q);d.append(figure)}}).catch(()=>{p.textContent='No fue posible cargar las referencias gráficas.'});root.append(d);continue}const values=keys.filter(k=>r[k]);if(!values.length){const p=document.createElement('p');p.textContent=title==='Galería documental'?'Material gráfico pendiente de incorporación y revisión de publicación.':'Información documental pendiente de incorporación.';d.append(p)}else for(const k of values){const p=document.createElement('p');p.textContent=k.replaceAll('_',' ')+': '+r[k];d.append(p)}root.append(d)}}
+function renderFicheSections(r){const root=$('dialog-sections');root.replaceChildren();if(r.publicacion_gestor){if(r.documentacion_gestor)renderDocumentacionGestor(root,r.documentacion_gestor,false);else{const p=document.createElement('p');p.textContent='Se muestran únicamente los campos territoriales autorizados. La documentación adicional aún no está disponible para publicación.';root.append(p);}return;}for(const [title,keys] of [['Antecedentes e historia',['antecedentes','historia']],['Hallazgos arqueológicos',['hallazgos']],['Arquitectura y distribución espacial',['arquitectura','distribucion_espacial']],['Características arqueológicas',['monumentos','juego_pelota','edificios','arte_rupestre','plazas']],['Galería documental',[]],['Referencias bibliográficas',['bibliografia']]]){const d=document.createElement('details');d.className='fiche-section';const summary=document.createElement('summary');summary.textContent=title;d.append(summary);if(title==='Características arqueológicas'){for(const [i,label] of archaeologyLabels.entries()){const p=document.createElement('p');p.textContent=label+': '+(hasFeature(r,i)?'Documentado históricamente':'Sin confirmación positiva en la matriz');d.append(p)}root.append(d);continue}if(title==='Galería documental'){const p=document.createElement('p');p.textContent='Material gráfico del inventario original. Selecciona una imagen para ampliarla. Créditos y derechos de reproducción sujetos a revisión.';d.append(p);fetch('data/galeria-guatemala.json').then(res=>{if(!res.ok)throw Error('inventario');return res.json()}).then(items=>{const matches=items.filter(x=>x.id===r.id);if(!matches.length){p.textContent='No se han incorporado referencias gráficas para esta ficha.';return}for(const item of matches){const q=document.createElement('p');q.textContent='Figura documental · página PDF '+item.pagina_pdf+' · '+(item.credito?'© '+item.credito:'Crédito pendiente de identificar');const figure=document.createElement('figure');figure.style.margin='12px 0';const link=document.createElement('a');link.href=item.archivo;link.target='_blank';link.rel='noopener noreferrer';const img=document.createElement('img');img.src=item.archivo;img.alt='Figura documental de '+r.nombre+' — página '+item.pagina_pdf;img.loading='lazy';img.style.cssText='display:block;max-width:100%;height:auto;margin:auto;border-radius:6px';link.append(img);figure.append(link,q);d.append(figure)}}).catch(()=>{p.textContent='No fue posible cargar las referencias gráficas.'});root.append(d);continue}const values=keys.filter(k=>r[k]);if(!values.length){const p=document.createElement('p');p.textContent=title==='Galería documental'?'Material gráfico pendiente de incorporación y revisión de publicación.':'Información documental pendiente de incorporación.';d.append(p)}else for(const k of values){const p=document.createElement('p');p.textContent=k.replaceAll('_',' ')+': '+r[k];d.append(p)}root.append(d)}if(r.documentacion_gestor)renderDocumentacionGestor(root,r.documentacion_gestor,true)}
+
+function renderDocumentacionGestor(root,d,complementaria){
+ const contenedor=document.createElement('div'), campos=d.campos;
+ if(complementaria){
+  const h=document.createElement('h3');h.textContent='Documentación complementaria autorizada';contenedor.append(h);
+ }
+ const seccion=(titulo,filas)=>{
+  if(!filas.length)return;
+  const detalle=document.createElement('details');detalle.className='fiche-section';
+  const encabezado=document.createElement('summary');encabezado.textContent=titulo;detalle.append(encabezado);
+  for(const [label,valor] of filas){
+   const p=document.createElement('p'), fuerte=document.createElement('strong');
+   fuerte.textContent=label+': ';p.append(fuerte,document.createTextNode(valor));detalle.append(p);
+  }
+  contenedor.append(detalle);
+ };
+ const filas=keys=>keys.filter(k=>Object.hasOwn(campos,k)).map(k=>[camposDocumentales[k],campos[k]]);
+ if(complementaria)seccion('Información cronológica y regional',filas(['temporalidad','region','primer_reporte']));
+ seccion('Antecedentes e historia',filas(['antecedentes','historia']));
+ seccion('Hallazgos arqueológicos',filas(['hallazgos']));
+ seccion('Arquitectura y distribución espacial',filas(['arquitectura','distribucion_espacial']));
+ seccion('Características arqueológicas',tiposDocumentales.flatMap((k,i)=>Object.hasOwn(d.caracteristicas,k)?[[archaeologyLabels[i],estadosDocumentales[d.caracteristicas[k]]]]:[]));
+ seccion('Referencias bibliográficas',[...filas(['bibliografia']),['Referencia de la autorización',d.referencia]]);
+ const nota=document.createElement('p');nota.className='muted';nota.textContent='Solo se muestran los campos expresamente autorizados. Los campos omitidos no indican ausencia arqueológica. Esta exportación no incorpora imágenes.';contenedor.append(nota);
+ root.append(contenedor);
+}
 
 const archaeologyBits=["00000","10000","10000","10010","11100","10000","10000","11100","10110","10100","11100","00000","10000","11010","10000","11000","00000","10100","11100","11010","11100","10100","11110","11000","11000","11100","11100","00000","10100","10001","11100","11100","10000","00000","10000","00000","11100","00000","00000","11000","10100","10000","10000","10000","11100","11000","00000","10000","11000","10010","11000","10100","11010","00000","10100","10000","11100","10000","00000","00000","10000","10000","00000","10100","11100","10000","10100","11000","00000","11100","10100","10000","11000","10100","11000","10000","10000","10100","10000","10001","10000","00000","00000","10100","00000","10000","10000","11000","10110","10000","10100","11000","00000","11000","00000","10100","11000","00000","10000","00000","11000","00000","11100","00000","00000","10000","11010","11100","11100","10000"];
 const archaeologyLabels=['Edificios y estructuras','Plazas','Juegos de pelota','Monumentos','Arte rupestre'];
-function hasFeature(r,k){if(r.publicacion_gestor)return false;const m=/^GT-GUA-F(\d{4})$/.exec(r.id);return !!m&&archaeologyBits[Number(m[1])-1]?.[Number(k)]==='1'}
+function hasFeature(r,k){if(r.publicacion_gestor)return r.documentacion_gestor?.caracteristicas?.[tiposDocumentales[Number(k)]]==='documentado';const m=/^GT-GUA-F(\d{4})$/.exec(r.id);return !!m&&archaeologyBits[Number(m[1])-1]?.[Number(k)]==='1'}
 function initArchaeology(){const label=document.createElement('label');label.textContent='Característica histórica documentada';const select=document.createElement('select');select.id='arqueo-feature';select.add(new Option('Todas las características',''));archaeologyLabels.forEach((v,i)=>select.add(new Option(v,String(i))));label.append(select);label.htmlFor=select.id;$('period').after(label,select);select.addEventListener('change',render);const panel=document.createElement('div');panel.id='arqueo-stats';$('stats-period-chart').after(panel)}
-function renderArchaeology(rows){const panel=$('arqueo-stats');if(!panel)return;panel.replaceChildren();const h=document.createElement('h3');h.textContent='Características históricas documentadas';panel.append(h);const note=document.createElement('p');const revisadas=rows.filter(r=>!r.publicacion_gestor&&/^GT-GUA-F\d{4}$/.test(r.id));note.textContent='Fichas con matriz histórica disponible: '+revisadas.length+' de '+rows.length+'. Los registros sin matriz no se clasifican como ausencia de evidencia.';panel.append(note);const bars=document.createElement('div');bars.id='arqueo-bars';panel.append(bars);statsBars('arqueo-bars',archaeologyLabels.map((v,i)=>[v,revisadas.filter(r=>hasFeature(r,i)).length]),revisadas.length)}
+function renderArchaeology(rows){const panel=$('arqueo-stats');if(!panel)return;panel.replaceChildren();const h=document.createElement('h3');h.textContent='Características históricas documentadas';panel.append(h);const note=document.createElement('p');const historicas=rows.filter(r=>!r.publicacion_gestor&&/^GT-GUA-F\d{4}$/.test(r.id));const gestoras=rows.filter(r=>r.publicacion_gestor&&Object.keys(r.documentacion_gestor?.caracteristicas||{}).length>0);note.textContent='Matriz histórica: '+historicas.length+' fichas; características autorizadas por el Gestor: '+gestoras.length+'. Los porcentajes usan todas las fichas filtradas; una característica sin información no se clasifica como ausencia.';panel.append(note);const bars=document.createElement('div');bars.id='arqueo-bars';panel.append(bars);statsBars('arqueo-bars',archaeologyLabels.map((v,i)=>[v,rows.filter(r=>hasFeature(r,i)).length]),rows.length)}
